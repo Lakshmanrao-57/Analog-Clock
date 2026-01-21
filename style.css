@@ -1,0 +1,91 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'poppins' sans-serif;
+}
+body{
+    height: 100vh;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    background: linear-gradient(45deg,skyblue,lightgreen);
+}
+.container{
+    position:relative;
+    width: 300px;
+    height:300px;
+}
+.container img{
+    width: 100%;
+    height:100%;
+    border-radius: 50%;
+    box-shadow: 0px 3px 15px rgb(166, 49, 180);
+}
+.numbers span{
+    position: absolute;
+    font-size:18px;
+    font-weight:bold;
+    color:skyblue;
+}
+.numbers span:nth-child(1){
+    top:5px;
+    left: 50%;
+    transform:translate(-50%);
+}
+.numbers span:nth-child(2){
+    left:8px;
+    top:50%;
+    transform:translate(-50%);
+}
+.numbers span:nth-child(3){
+    right: 2px;
+    top:50%;
+    transform:translate(-50%);
+}
+.numbers span:nth-child(4){
+    bottom:2px;
+    left: 50%;
+    transform:translate(-50%);
+}
+.arrows{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%,50%);
+}
+.arrows div{
+    position: absolute;
+    bottom:0%;
+    left:50%;
+    transform-origin:bottom;
+    transform: translateX(-50%);
+    border-radius:5px;
+}
+.hour{
+    width: 8px;
+    height: 60px;
+    background:gold;
+}
+.minute{
+    width:7px;
+    height: 83px;
+    background:darkblue;
+}
+.seconds{
+    width:4px;
+    height: 95px;
+    background: red;
+}
+.container::after{
+    content:"";
+    position: absolute;
+    width:12px;
+    height:12px;
+    background:green;
+    border-radius:50%;
+    top:50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
